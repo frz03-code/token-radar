@@ -1,0 +1,24 @@
+:root { color-scheme: dark; --bg:#0b0f14; --card:#121922; --line:#223041; --text:#e8eef4; --muted:#93a5b5; --accent:#ffb454; --good:#4ade80; --bad:#f87171; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: ui-sans-serif, system-ui, sans-serif; background:var(--bg); color:var(--text); }
+header { padding:28px 36px 10px; }
+h1 { margin:0 0 6px; font-size:34px; letter-spacing:-.5px; }
+.sub { color:var(--muted); max-width:900px; line-height:1.5; margin:0 0 8px; }
+.meta { color:var(--accent); font-size:13px; margin:0 0 16px; }
+.controls { display:flex; gap:14px; flex-wrap:wrap; align-items:center; }
+.controls input[type=search], .controls select { background:var(--card); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:9px 12px; font-size:14px; }
+.controls label { color:var(--muted); font-size:14px; }
+main { display:grid; grid-template-columns: 1fr 380px; gap:18px; padding:18px 36px; align-items:start; }
+.row { display:grid; grid-template-columns: 44px 1.4fr .9fr .8fr .8fr .7fr; gap:10px; padding:11px 14px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; background:var(--card); cursor:pointer; align-items:center; }
+.row:hover, .row.active { border-color:var(--accent); }
+.rank { font-weight:700; color:var(--accent); font-size:18px; }
+.name { font-weight:600; }
+.small { color:var(--muted); font-size:12px; }
+.up { color:var(--good); } .down { color:var(--bad); }
+.badge { display:inline-block; border:1px solid var(--accent); color:var(--accent); border-radius:20px; padding:1px 8px; font-size:11px; margin-left:6px; }
+#detail { position:sticky; top:18px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px; }
+#detail h2 { margin:0 0 4px; font-size:22px; }
+#detail ol { padding-left:18px; line-height:1.55; color:var(--muted); font-size:14px; }
+.kv { display:flex; justify-content:space-between; padding:6px 0; border-bottom:1px dashed var(--line); font-size:14px; }
+.kv span:first-child { color:var(--muted); }
+footer { padding:6px 36px 30px; color:var(--muted); font-size:13px; line-height:1.6; max-width:1000px; }

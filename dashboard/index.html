@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pre-Token Radar — momentum-adjusted, category-relative</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1>Pre-Token Radar</h1>
+  <p class="sub">200 protocols that record no token, ranked by momentum-adjusted implied value.
+  Shrinking giants get penalised; every row shows its category percentile and a value band, not false precision.</p>
+  <p class="meta" id="meta"></p>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Search name, category, chain">
+    <select id="cat"><option value="">All categories</option></select>
+    <label><input type="checkbox" id="watch"> Watchlist $50M+ only</label>
+    <label><input type="checkbox" id="rising"> Rising TVL only</label>
+  </div>
+</header>
+<main>
+  <section id="board"></section>
+  <aside id="detail"></aside>
+</main>
+<footer>
+  <p>Model: implied value = TVL × category multiple × maturity × momentum factor
+  (7-day TVL change clamped to ±30%, factor 0.55×–1.45×). Band = 0.6×–1.7× of base.
+  “Records no token” is DefiLlama's record, not proof none exists. Not financial advice.</p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
